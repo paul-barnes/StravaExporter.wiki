@@ -21,7 +21,10 @@ StravaExporter activity _activity-ids_ [--output-path|-o _path_] [--save-config]
 
 ## Building
 StravaExporter is built in Visual Studio 2017 against .NET Framework 4.5. It has dependencies on the following Nugets from nuget.org:
+
 CommandLineParser 2.5.0
+
 Newtonsoft.Json 10.0.3
+
 StrongNamer 0.0.8
 
