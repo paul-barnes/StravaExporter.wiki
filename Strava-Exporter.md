@@ -2,6 +2,7 @@ StravaExporter is a command line program to export Strava activities to your loc
 
 ## Usage
 > StravaExporter help
+
 Display the list of available verbs
 
 
