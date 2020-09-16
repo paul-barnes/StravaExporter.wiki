@@ -11,7 +11,7 @@ Authorization is done automatically the first time you run an export, and the au
 
 > StravaExporter export [--days|-d _n_] [--output-path|-o _path_] [--save-config] [--fix-hrspikes _max_]
 
-Export all activities in the last _n_ days to the specified _output-path_. Days will default to 5 if not provided. If --save-config is specified, the specified days and path will be saved to the config file and used as the defaults on the next run. I had some issues occasionally where my heart rate monitor data would spike to completely unreasonable values. This frequently happens on cool, dry days where the HR strap may not have a good conductivity with skin. The --fix-hrspikes option will replace all heart rate data points above _max_ with the average heart rate computed without these spurious values. 
+> Export all activities in the last _n_ days to the specified _output-path_. Days will default to 5 if not provided. If --save-config is specified, the specified days and path will be saved to the config file and used as the defaults on the next run. I had some issues occasionally where my heart rate monitor data would spike to completely unreasonable values. This frequently happens on cool, dry days where the HR strap may not have a good conductivity with skin. The --fix-hrspikes option will replace all heart rate data points above _max_ with the average heart rate computed without these spurious values. 
 
 Typically you would want to set a default output directory with the --save-config option and then not need to specify it anymore. The app will skip downloading activities which already exist in the output directory. 
 
