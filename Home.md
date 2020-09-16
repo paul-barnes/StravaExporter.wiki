@@ -17,6 +17,8 @@ StravaExporter export [--days|-d _n_] [--output-path|-o _path_] [--save-config] 
 
 > Typically you would want to set a default output directory with the --save-config option and then not need to specify it anymore. The app will skip downloading activities which already exist in the output directory. 
 
+> User settings are persisted under C:\Users\[username]\AppData\Local\StravaExporter
+
 StravaExporter activity _activity-ids_ [--output-path|-o _path_] [--save-config] [--fix-hrspikes _max_]
 
 > Download the specified activity or activities. The activity id can be seen on the Strava site. If you browse to a specific activity on Strava, the url looks like this: https://www.strava.com/activities/4066029826. Here the activity id is 4066029826.  The remaining options are as described for the export verb. 
